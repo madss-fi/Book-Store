@@ -6,7 +6,7 @@
     const port = 8800;
 
     app.use(cors());
-    app.use(express.json()); // ⭐⭐ Important for req.body ⭐⭐
+    app.use(express.json()); //Important for req.body
 
     // Create MySQL connection
     const connection = mysql.createConnection({
